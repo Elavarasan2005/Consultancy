@@ -1,0 +1,248 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #fffaf3;
+  color: #3e2723;
+}
+
+/* Header */
+.header {
+  background: #3e2723;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+}
+.header nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-weight: 500;
+}
+.header nav a:hover {
+  color: #ffcc80;
+}
+
+/* About */
+.about-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 100px;
+  background: linear-gradient(to right, #fffaf3, #f4e7dc);
+}
+.about-left {
+  flex: 1;
+}
+.about-title {
+  font-size: 44px;
+  margin-bottom: 20px;
+}
+.about-title span {
+  color: #c68b59;
+}
+.about-text {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #5c4033;
+}
+.about-btn {
+  margin-top: 20px;
+  background: #c68b59;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.about-btn:hover {
+  background: #a06b3c;
+}
+.about-right img {
+  width: 450px;
+  border-radius: 10px;
+}
+
+/* Shop */
+.shop-wrapper {
+  background: linear-gradient(to bottom, #fffaf3, #f9f3ef);
+  padding: 70px 80px;
+  min-height: 100vh;
+}
+.shop-heading {
+  text-align: center;
+  font-size: 36px;
+  color: #3e2723;
+  margin-bottom: 50px;
+}
+.shop-section {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 40px;
+}
+.shop-section h2 {
+  text-align: center;
+  color: #c68b59;
+  margin-bottom: 20px;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+.product-card {
+  background: #fffaf3;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+.product-card:hover {
+  transform: scale(1.05);
+}
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.product-card button {
+  margin-top: 10px;
+  background: #c68b59;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.product-card button:hover {
+  background: #a06b3c;
+}
+/* 🌾 Factory & Gallery Section */
+.factory-section {
+  background-color: #fffaf3;
+  text-align: center;
+  padding: 70px 80px;
+  color: #3e2723;
+}
+
+.factory-section h2 {
+  font-size: 32px;
+  color: #c68b59;
+  margin-bottom: 20px;
+}
+
+.factory-section p {
+  max-width: 900px;
+  margin: 0 auto 40px auto;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #5c4033;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.gallery-item {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.gallery-item:hover {
+  transform: scale(1.03);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.gallery-item p {
+  padding: 15px;
+  font-size: 16px;
+  color: #5c4033;
+  text-align: left;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .factory-section {
+    padding: 40px 20px;
+  }
+
+  .gallery-item img {
+    height: 220px;
+  }
+}
+/* 🪡 Process Section */
+.process-section {
+  background-color: #fdf6ee;
+  text-align: center;
+  padding: 80px 60px;
+  color: #3e2723;
+}
+
+.process-section h2 {
+  font-size: 32px;
+  color: #c68b59;
+  margin-bottom: 20px;
+}
+
+.process-section p {
+  max-width: 900px;
+  margin: 0 auto 40px auto;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #5c4033;
+}
+
+.process-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.process-item {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  max-width: 320px;
+  transition: transform 0.3s ease;
+}
+
+.process-item:hover {
+  transform: translateY(-5px);
+}
+
+.process-item img {
+  width: 100%;
+  border-radius: 10px;
+  height: 220px;
+  object-fit: cover;
+}
+
+.process-item h4 {
+  margin-top: 15px;
+  font-size: 20px;
+  color: #a06b3c;
+}
+
+.process-item p {
+  font-size: 15px;
+  color: #5c4033;
+  margin-top: 5px;
+}

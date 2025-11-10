@@ -1,0 +1,114 @@
+.buy-page {
+  background: linear-gradient(to right, #fffaf3, #f4e7dc);
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+}
+
+.buy-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  max-width: 850px;
+  width: 100%;
+}
+
+.buy-card img {
+  width: 350px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.buy-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.buy-details h2 {
+  color: #3e2723;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.buy-details p {
+  font-size: 18px;
+  color: #5c4033;
+  margin-bottom: 20px;
+}
+
+/* 🧾 Order Form */
+.order-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.order-form label {
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #3e2723;
+}
+
+.order-form input,
+.order-form textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #d1b9a3;
+  border-radius: 6px;
+  font-size: 15px;
+  background-color: #fffaf3;
+  color: #3e2723;
+}
+
+.order-form textarea {
+  resize: none;
+  height: 80px;
+}
+
+.order-form button {
+  background-color: #c68b59;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 17px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: fit-content;
+}
+
+.order-form button:hover {
+  background-color: #a06b3c;
+  transform: scale(1.05);
+}
+
+.Toastify__toast {
+  font-family: "Poppins", sans-serif;
+  background: #c68b59;
+  color: #fff;
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .buy-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .buy-card img {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .order-form button {
+    align-self: center;
+  }
+}
